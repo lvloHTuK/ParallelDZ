@@ -1,0 +1,14 @@
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\bin\Debug\net10.0\ParallelDZ.exe
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\bin\Debug\net10.0\ParallelDZ.deps.json
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\bin\Debug\net10.0\ParallelDZ.runtimeconfig.json
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\bin\Debug\net10.0\ParallelDZ.dll
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\bin\Debug\net10.0\ParallelDZ.pdb
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\ParallelDZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\ParallelDZ.AssemblyInfoInputs.cache
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\ParallelDZ.AssemblyInfo.cs
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\ParallelDZ.csproj.CoreCompileInputs.cache
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\ParallelDZ.dll
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\refint\ParallelDZ.dll
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\ParallelDZ.pdb
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\ParallelDZ.genruntimeconfig.cache
+C:\Users\Sibmag\source\repos\ParallelDZ\ParallelDZ\obj\Debug\net10.0\ref\ParallelDZ.dll
